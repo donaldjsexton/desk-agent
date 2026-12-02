@@ -8,6 +8,10 @@ Built and run by Donald Sexton on a single Linux machine. This repo is a sanitiz
 client data, credentials and server addresses are not included, and some paths and
 hostnames are placeholders (`prod` is an SSH alias for the production host).
 
+![Desk PWA: chat, posts, emails, plan and alerts tabs (sample data)](docs/screenshot.png)
+
+*The PWA on a sample conversation. Real client data is never used in screenshots.*
+
 ## What's in it
 
 | Path | What it does |
