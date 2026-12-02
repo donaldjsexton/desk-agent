@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<title>Desk</title>
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="theme-color" content="#14121f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="stylesheet" href="/style.css?v=50">
+</head><body>
+<header>
+  <div class="top">
+    <span class="dot" id="dot"></span><b>Desk</b>
+    <span id="busy" hidden>working…</span>
+    <span class="sp"></span>
+    <button id="stop" hidden>Stop</button>
+    <button id="kt" hidden>Kasm</button>
+    <button id="ctl" hidden>Take control</button>
+    <button id="notify" class="icon" aria-label="Alerts">🔕</button>
+  </div>
+</header>
+<div id="agents"></div>
+<div id="list"></div>
+<iframe id="screen" hidden title="Desktop"></iframe>
+<div id="chips" hidden></div>
+<form id="form">
+  <input type="file" id="file" hidden multiple>
+  <div id="box"><button type="button" id="attach" class="icon" aria-label="Attach">📎</button>
+  <textarea id="input" rows="1" placeholder="Message" enterkeyhint="send"></textarea></div>
+  <button type="submit" id="send" aria-label="Send">↑</button>
+</form>
+<nav class="tabs">
+  <button class="tab on" data-v="chat"><span class="ti">💬</span><span class="tl">Chat</span></button>
+  <button class="tab" data-v="logs"><span class="ti">📋</span><span class="tl">Activity</span></button>
+  <button class="tab" data-v="posts"><span class="ti">🖼️<i id="pc"></i></span><span class="tl">Posts</span></button>
+  <button class="tab" data-v="emails"><span class="ti">✉️</span><span class="tl">Emails</span></button>
+  <button class="tab" data-v="plan"><span class="ti">🗓️</span><span class="tl">Plan</span></button>
+  <button class="tab" data-v="alerts"><span class="ti">🔔<i id="nc"></i></span><span class="tl">Alerts</span></button>
+  <button class="tab" data-v="screen"><span class="ti">🖥️</span><span class="tl">Screen</span></button>
+  <button class="tab" id="gamebtn"><span class="ti">🎮</span><span class="tl">Game</span></button>
+</nav>
+<script src="/app.js?v=43"></script>
+<script>document.getElementById("gamebtn").onclick=()=>{location.href="/game/index.html"}</script>
+</body></html>
